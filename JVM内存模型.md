@@ -1,5 +1,6 @@
 Welcome to the jvm wiki!
 http://blog.csdn.net/rainnnbow/article/details/50541079
+http://blog.csdn.net/steady_pace/article/details/51254740
 Java程序的运行是通过Java虚拟机来实现的。通过类加载器将class字节码文件加载进JVM，然后根据预定的规则执行。Java虚拟机在执行Java程序的过程中会把它所管理的内存划分为若干个不同的数据区域。这些内存区域被统一叫做运行时数据区。Java运行时数据区大致可以划分为5个部分。如下图所示。在这里要特别指出，我们现在说的JVM内存划分是概念模型。具体到每个JVM的具体实现可能会有所不同。具体JVM的实现我只会提到HotSpot虚拟机的实现细节。
 程序计数器
 
